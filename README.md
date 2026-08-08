@@ -1,1 +1,5 @@
-# sql-select-fundamentals
+¿Por qué es mala práctica usar SELECT * en producción? Mencioná al menos dos razones concretas (rendimiento, mantenibilidad, seguridad).
+SELECT * es mala práctica porque hace que la consulta sea más lenta y trae más datos de los que necesitamos. Además, si a la tabla le agregan una columna nueva, esa consulta la va a devolver sin que nosotros lo pidamos, lo que puede desordenar un reporte o incluso mostrar información que no debería compartirse.
+
+¿Por qué son importantes los alias para un stakeholder no técnico? Explicá con un ejemplo concreto cómo un alias transforma total_amount en algo que cualquier persona del área de finanzas puede interpretar directamente.
+Los alias son importantes porque le dan un nombre entendible a columnas que en la base de datos están en inglés técnico. Por ejemplo, total_amount no dice nada de una a alguien de finanzas, pero si le ponemos AS monto_total, cualquiera que abra el reporte sabe que ahí está la plata total de la venta, sin tener que preguntar qué significa.
